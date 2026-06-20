@@ -1,0 +1,128 @@
+<?xml version="1.0"?>
+<cteProc xmlns="http://www.portalfiscal.inf.br/cte" versao="4.00">
+  <CTe xmlns="http://www.portalfiscal.inf.br/cte">
+    <infCte Id="CTe35260511223344000199570010000000011000000001" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <cCT>00000001</cCT>
+        <CFOP>5352</CFOP>
+        <natOp>PRESTACAO DE SERVICO DE TRANSP</natOp>
+        <mod>57</mod>
+        <serie>1</serie>
+        <nCT>1</nCT>
+        <dhEmi>2026-05-31T23:00:00-03:00</dhEmi>
+        <tpImp>1</tpImp>
+        <tpEmis>1</tpEmis>
+        <cDV>1</cDV>
+        <tpAmb>1</tpAmb>
+        <tpCTe>0</tpCTe>
+        <procEmi>0</procEmi>
+        <verProc>1.0.0</verProc>
+        <cMunEnv>3533601</cMunEnv>
+        <xMunEnv>MUNICIPIO EXEMPLO ENVIO</xMunEnv>
+        <UFEnv>SP</UFEnv>
+        <modal>01</modal>
+        <tpServ>0</tpServ>
+        <cMunIni>3525102</cMunIni>
+        <xMunIni>MUNICIPIO EXEMPLO INICIO</xMunIni>
+        <UFIni>SP</UFIni>
+        <cMunFim>3540200</cMunFim>
+        <xMunFim>MUNICIPIO EXEMPLO FIM</xMunFim>
+        <UFFim>SP</UFFim>
+        <retira>1</retira>
+        <indIEToma>1</indIEToma>
+        <toma3>
+          <toma>3</toma>
+        </toma3>
+      </ide>
+      <emit>
+        <CNPJ>11223344000199</CNPJ>
+        <IE>484025893119</IE>
+        <xNome>TRANSPORTADORA EXEMPLO SIMPLES LTDA</xNome>
+        <xFant>TRANSPORTADORA EXEMPLO</xFant>
+        <enderEmit>
+          <xLgr>RUA EXEMPLO TRANSPORTADORA</xLgr>
+          <nro>385</nro>
+          <xBairro>CENTRO</xBairro>
+          <cMun>3533601</cMun>
+          <xMun>MUNICIPIO EXEMPLO ENVIO</xMun>
+          <CEP>14670005</CEP>
+          <UF>SP</UF>
+        </enderEmit>
+        <CRT>1</CRT>
+      </emit>
+      <rem>
+        <CNPJ>55109565000527</CNPJ>
+        <IE>399074556110</IE>
+        <xNome>REMETENTE EXEMPLO INDUSTRIA SA</xNome>
+        <enderReme>
+          <xLgr>FAZENDA EXEMPLO</xLgr>
+          <nro>S/N</nro>
+          <xBairro>ZONA RURAL</xBairro>
+          <cMun>3525102</cMun>
+          <xMun>MUNICIPIO EXEMPLO INICIO</xMun>
+          <CEP>14680000</CEP>
+          <UF>SP</UF>
+          <cPais>1058</cPais>
+          <xPais>Brasil</xPais>
+        </enderReme>
+      </rem>
+      <dest>
+        <CNPJ>44555666000122</CNPJ>
+        <IE>550001032115</IE>
+        <xNome>COMPRADOR EXEMPLO COMERCIO LTDA</xNome>
+        <enderDest>
+          <xLgr>FAZENDA EXEMPLO DESTINO</xLgr>
+          <nro>S/N</nro>
+          <xBairro>ZONA RURAL</xBairro>
+          <cMun>3540200</cMun>
+          <xMun>MUNICIPIO EXEMPLO FIM</xMun>
+          <CEP>14180000</CEP>
+          <UF>SP</UF>
+          <cPais>1058</cPais>
+          <xPais>Brasil</xPais>
+        </enderDest>
+      </dest>
+      <vPrest>
+        <vTPrest>7409.21</vTPrest>
+        <vRec>7409.21</vRec>
+      </vPrest>
+      <imp>
+        <ICMS>
+          <ICMSSN>
+            <CST>90</CST>
+            <indSN>1</indSN>
+          </ICMSSN>
+        </ICMS>
+      </imp>
+      <infCTeNorm>
+        <infCarga>
+          <vCarga>0.00</vCarga>
+          <proPred>Mercadoria Exemplo</proPred>
+          <infQ>
+            <cUnid>02</cUnid>
+            <tpMed>TON</tpMed>
+            <qCarga>702.9000</qCarga>
+          </infQ>
+        </infCarga>
+        <infModal versaoModal="4.00">
+          <rodo>
+            <RNTRC>58143377</RNTRC>
+          </rodo>
+        </infModal>
+      </infCTeNorm>
+    </infCte>
+  </CTe>
+  <protCTe versao="4.00">
+    <infProt>
+      <tpAmb>1</tpAmb>
+      <verAplic>TESTE</verAplic>
+      <chCTe>35260511223344000199570010000000011000000001</chCTe>
+      <dhRecbto>2026-06-05T17:44:42-03:00</dhRecbto>
+      <nProt>135260000000001</nProt>
+      <digVal>AAAAAAAAAAAAAAAAAAAAAAAAAAA=</digVal>
+      <cStat>100</cStat>
+      <xMotivo>Autorizado o uso do CT-e.</xMotivo>
+    </infProt>
+  </protCTe>
+</cteProc>

@@ -1,0 +1,46 @@
+{
+  "name": "simples-apuracao-rtc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ferramenta web de apuração de créditos e débitos de IBS/CBS (Reforma Tributária do Consumo, LC 214/2025)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "next": "15.5.x",
+    "react": "19.x",
+    "react-dom": "19.x",
+    "zustand": "5.0.x",
+    "fast-xml-parser": "5.8.x",
+    "jszip": "3.10.x",
+    "xlsx": "0.18.x",
+    "recharts": "latest",
+    "lucide-react": "0.513.x",
+    "react-markdown": "10.x",
+    "remark-gfm": "latest",
+    "@supabase/supabase-js": "latest",
+    "@supabase/ssr": "latest",
+    "@fontsource/outfit": "latest",
+    "@fontsource/ibm-plex-mono": "latest"
+  },
+  "devDependencies": {
+    "typescript": "5.x",
+    "tailwindcss": "4.x",
+    "vitest": "4.x",
+    "@vitest/coverage-v8": "4.x",
+    "@testing-library/react": "16.x",
+    "@testing-library/jest-dom": "latest",
+    "jsdom": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "15.5.x"
+  }
+}

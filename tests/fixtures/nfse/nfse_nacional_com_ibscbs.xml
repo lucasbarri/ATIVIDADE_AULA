@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<NFSe xmlns="http://www.sped.fazenda.gov.br/nfse" versao="1.00">
+  <infNFSe Id="NFS35260588888888000177000000000000001234567890">
+    <nNFSe>123456</nNFSe>
+    <dhProc>2026-06-08T13:00:00-03:00</dhProc>
+    <cStat>100</cStat>
+    <emit>
+      <CNPJ>88888888000177</CNPJ>
+      <xNome>PRESTADORA EXEMPLO SERVICOS LTDA</xNome>
+      <CRT>3</CRT>
+    </emit>
+    <toma>
+      <CNPJ>44555666000122</CNPJ>
+      <xNome>COMPRADOR EXEMPLO COMERCIO LTDA</xNome>
+    </toma>
+    <valores>
+      <vServPrest>
+        <vServ>3000.00</vServ>
+      </vServPrest>
+    </valores>
+    <IBSCBS>
+      <gIBSCBS>
+        <vBC>3000.00</vBC>
+        <gIBSUF>
+          <pIBSUF>0.1000</pIBSUF>
+          <vIBSUF>3.00</vIBSUF>
+        </gIBSUF>
+        <gIBSMun>
+          <pIBSMun>0.0000</pIBSMun>
+          <vIBSMun>0.00</vIBSMun>
+        </gIBSMun>
+        <vIBS>3.00</vIBS>
+        <gCBS>
+          <pCBS>0.9000</pCBS>
+          <vCBS>27.00</vCBS>
+        </gCBS>
+      </gIBSCBS>
+    </IBSCBS>
+    <DPS>
+      <infDPS Id="DPS35260588888888000177000000000000001234567890">
+        <serie>1</serie>
+        <nDPS>987</nDPS>
+        <dhEmi>2026-06-08T12:55:00-03:00</dhEmi>
+        <tpAmb>1</tpAmb>
+        <prest>
+          <CNPJ>88888888000177</CNPJ>
+        </prest>
+        <toma>
+          <CNPJ>44555666000122</CNPJ>
+          <xNome>COMPRADOR EXEMPLO COMERCIO LTDA</xNome>
+        </toma>
+        <serv>
+          <cServ>
+            <cTribNac>010701</cTribNac>
+            <xDescServ>Consultoria empresarial exemplo</xDescServ>
+          </cServ>
+        </serv>
+      </infDPS>
+    </DPS>
+  </infNFSe>
+</NFSe>

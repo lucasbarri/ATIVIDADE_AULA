@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#">
+  <Nfse versao="2.01">
+    <InfNfse Id="XYZ987EXEMPLO00000000000000002">
+      <Numero>9001</Numero>
+      <CodigoVerificacao>09EXEMPLO</CodigoVerificacao>
+      <DataEmissao>2026-06-10T14:00:00</DataEmissao>
+      <ValoresNfse>
+        <BaseCalculo>3000.00</BaseCalculo>
+        <Aliquota>5.00</Aliquota>
+        <ValorIss>150.00</ValorIss>
+        <ValorLiquidoNfse>2850.00</ValorLiquidoNfse>
+      </ValoresNfse>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj>
+            <Cnpj>88888888000177</Cnpj>
+          </CpfCnpj>
+          <InscricaoMunicipal>54000099999</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>PRESTADORA EXEMPLO RPA SERVICOS LTDA</RazaoSocial>
+        <Endereco>
+          <Endereco>AVENIDA EXEMPLO</Endereco>
+          <Numero>1000</Numero>
+          <Bairro>CENTRO</Bairro>
+          <CodigoMunicipio>3550308</CodigoMunicipio>
+          <Uf>SP</Uf>
+          <CodigoPais>1058</CodigoPais>
+          <Cep>01000000</Cep>
+        </Endereco>
+      </PrestadorServico>
+      <OrgaoGerador>
+        <CodigoMunicipio>3550308</CodigoMunicipio>
+        <Uf>SP</Uf>
+      </OrgaoGerador>
+      <DeclaracaoPrestacaoServico>
+        <InfDeclaracaoPrestacaoServico>
+          <Competencia>2026-06-01</Competencia>
+          <Servico>
+            <Valores>
+              <ValorServicos>3000.00</ValorServicos>
+              <ValorDeducoes>0.00</ValorDeducoes>
+              <ValorPis>0.00</ValorPis>
+              <ValorCofins>0.00</ValorCofins>
+              <ValorInss>0.00</ValorInss>
+              <ValorIr>0.00</ValorIr>
+              <ValorCsll>0.00</ValorCsll>
+              <OutrasRetencoes>0.00</OutrasRetencoes>
+              <ValorIss>150.00</ValorIss>
+              <Aliquota>5.00</Aliquota>
+              <DescontoIncondicionado>0.00</DescontoIncondicionado>
+              <DescontoCondicionado>0.00</DescontoCondicionado>
+            </Valores>
+            <IssRetido>2</IssRetido>
+            <ItemListaServico>010701</ItemListaServico>
+            <CodigoTributacaoMunicipio>0000010700001</CodigoTributacaoMunicipio>
+            <Discriminacao>Consultoria empresarial exemplo</Discriminacao>
+            <CodigoMunicipio>3550308</CodigoMunicipio>
+            <ExigibilidadeISS>1</ExigibilidadeISS>
+            <MunicipioIncidencia>3550308</MunicipioIncidencia>
+          </Servico>
+          <Prestador>
+            <CpfCnpj>
+              <Cnpj>88888888000177</Cnpj>
+            </CpfCnpj>
+            <InscricaoMunicipal>54000099999</InscricaoMunicipal>
+          </Prestador>
+          <Tomador>
+            <IdentificacaoTomador>
+              <CpfCnpj>
+                <Cnpj>44555666000122</Cnpj>
+              </CpfCnpj>
+            </IdentificacaoTomador>
+            <RazaoSocial>COMPRADOR EXEMPLO COMERCIO LTDA</RazaoSocial>
+          </Tomador>
+          <OptanteSimplesNacional>2</OptanteSimplesNacional>
+          <IncentivoFiscal>2</IncentivoFiscal>
+        </InfDeclaracaoPrestacaoServico>
+      </DeclaracaoPrestacaoServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>

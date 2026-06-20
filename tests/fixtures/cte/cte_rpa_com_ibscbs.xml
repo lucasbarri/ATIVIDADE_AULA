@@ -1,0 +1,92 @@
+<?xml version="1.0"?>
+<cteProc xmlns="http://www.portalfiscal.inf.br/cte" versao="4.00">
+  <CTe xmlns="http://www.portalfiscal.inf.br/cte">
+    <infCte Id="CTe35260577777777000100570010000000022000000002" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <cCT>00000002</cCT>
+        <CFOP>5353</CFOP>
+        <natOp>PRESTACAO DE SERVICO DE TRANSP</natOp>
+        <mod>57</mod>
+        <serie>1</serie>
+        <nCT>2</nCT>
+        <dhEmi>2026-06-10T08:00:00-03:00</dhEmi>
+        <tpImp>1</tpImp>
+        <tpEmis>1</tpEmis>
+        <cDV>2</cDV>
+        <tpAmb>1</tpAmb>
+        <tpCTe>0</tpCTe>
+        <procEmi>0</procEmi>
+        <verProc>1.0.0</verProc>
+        <modal>01</modal>
+        <tpServ>0</tpServ>
+        <indIEToma>1</indIEToma>
+        <toma3>
+          <toma>3</toma>
+        </toma3>
+      </ide>
+      <emit>
+        <CNPJ>77777777000100</CNPJ>
+        <IE>123456789</IE>
+        <xNome>TRANSPORTADORA EXEMPLO RPA LTDA</xNome>
+        <CRT>3</CRT>
+      </emit>
+      <rem>
+        <CNPJ>99888777000155</CNPJ>
+        <IE>222333444</IE>
+        <xNome>INDUSTRIA EXEMPLO SP LTDA</xNome>
+      </rem>
+      <dest>
+        <CNPJ>44555666000122</CNPJ>
+        <IE>987654321</IE>
+        <xNome>COMPRADOR EXEMPLO COMERCIO LTDA</xNome>
+      </dest>
+      <vPrest>
+        <vTPrest>500.00</vTPrest>
+        <vRec>500.00</vRec>
+      </vPrest>
+      <imp>
+        <ICMS>
+          <ICMS00>
+            <CST>00</CST>
+            <vBC>500.00</vBC>
+            <pICMS>12.0000</pICMS>
+            <vICMS>60.00</vICMS>
+          </ICMS00>
+        </ICMS>
+        <IBSCBS>
+          <CST>000</CST>
+          <cClassTrib>000001</cClassTrib>
+          <gIBSCBS>
+            <vBC>500.00</vBC>
+            <gIBSUF>
+              <pIBSUF>0.1000</pIBSUF>
+              <vIBSUF>0.50</vIBSUF>
+            </gIBSUF>
+            <gIBSMun>
+              <pIBSMun>0.0000</pIBSMun>
+              <vIBSMun>0.00</vIBSMun>
+            </gIBSMun>
+            <vIBS>0.50</vIBS>
+            <gCBS>
+              <pCBS>0.9000</pCBS>
+              <vCBS>4.50</vCBS>
+            </gCBS>
+          </gIBSCBS>
+        </IBSCBS>
+      </imp>
+    </infCte>
+  </CTe>
+  <protCTe versao="4.00">
+    <infProt>
+      <tpAmb>1</tpAmb>
+      <verAplic>TESTE</verAplic>
+      <chCTe>35260577777777000100570010000000022000000002</chCTe>
+      <dhRecbto>2026-06-10T08:05:00-03:00</dhRecbto>
+      <nProt>135260000000002</nProt>
+      <digVal>BBBBBBBBBBBBBBBBBBBBBBBBBBB=</digVal>
+      <cStat>100</cStat>
+      <xMotivo>Autorizado o uso do CT-e.</xMotivo>
+    </infProt>
+  </protCTe>
+</cteProc>

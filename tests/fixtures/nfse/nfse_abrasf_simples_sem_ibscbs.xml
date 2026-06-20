@@ -1,0 +1,95 @@
+<?xml version="1.0"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#">
+  <Nfse versao="2.01">
+    <InfNfse Id="ABC123EXEMPLO00000000000000001">
+      <Numero>5750</Numero>
+      <CodigoVerificacao>08EXEMPLO</CodigoVerificacao>
+      <DataEmissao>2026-05-01T08:21:59</DataEmissao>
+      <OutrasInformacoes>Val. Aprox. Tributos:</OutrasInformacoes>
+      <ValoresNfse>
+        <BaseCalculo>132.00</BaseCalculo>
+        <Aliquota>4.69</Aliquota>
+        <ValorIss>6.19</ValorIss>
+        <ValorLiquidoNfse>125.81</ValorLiquidoNfse>
+      </ValoresNfse>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj>
+            <Cnpj>22333444000155</Cnpj>
+          </CpfCnpj>
+          <InscricaoMunicipal>54000008487</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>PRESTADORA EXEMPLO SERVICOS LTDA ME</RazaoSocial>
+        <NomeFantasia>PRESTADORA EXEMPLO</NomeFantasia>
+        <Endereco>
+          <Endereco>RUA EXEMPLO</Endereco>
+          <Numero>279</Numero>
+          <Bairro>CENTRO</Bairro>
+          <CodigoMunicipio>3537107</CodigoMunicipio>
+          <Uf>SP</Uf>
+          <CodigoPais>1058</CodigoPais>
+          <Cep>13920077</Cep>
+        </Endereco>
+      </PrestadorServico>
+      <OrgaoGerador>
+        <CodigoMunicipio>3537107</CodigoMunicipio>
+        <Uf>SP</Uf>
+      </OrgaoGerador>
+      <DeclaracaoPrestacaoServico>
+        <InfDeclaracaoPrestacaoServico>
+          <Competencia>2026-05-01</Competencia>
+          <Servico>
+            <Valores>
+              <ValorServicos>132.00</ValorServicos>
+              <ValorDeducoes>0.00</ValorDeducoes>
+              <ValorPis>0.00</ValorPis>
+              <ValorCofins>0.00</ValorCofins>
+              <ValorInss>0.00</ValorInss>
+              <ValorIr>0.00</ValorIr>
+              <ValorCsll>0.00</ValorCsll>
+              <OutrasRetencoes>0.00</OutrasRetencoes>
+              <ValorIss>6.19</ValorIss>
+              <Aliquota>4.69</Aliquota>
+              <DescontoIncondicionado>0.00</DescontoIncondicionado>
+              <DescontoCondicionado>0.00</DescontoCondicionado>
+            </Valores>
+            <IssRetido>1</IssRetido>
+            <ResponsavelRetencao>1</ResponsavelRetencao>
+            <ItemListaServico>110201</ItemListaServico>
+            <CodigoTributacaoMunicipio>0000110200001</CodigoTributacaoMunicipio>
+            <Discriminacao>monitoramento de alarme</Discriminacao>
+            <CodigoMunicipio>3537107</CodigoMunicipio>
+            <ExigibilidadeISS>1</ExigibilidadeISS>
+            <MunicipioIncidencia>3537107</MunicipioIncidencia>
+          </Servico>
+          <Prestador>
+            <CpfCnpj>
+              <Cnpj>22333444000155</Cnpj>
+            </CpfCnpj>
+            <InscricaoMunicipal>54000008487</InscricaoMunicipal>
+          </Prestador>
+          <Tomador>
+            <IdentificacaoTomador>
+              <CpfCnpj>
+                <Cnpj>44555666000122</Cnpj>
+              </CpfCnpj>
+            </IdentificacaoTomador>
+            <RazaoSocial>COMPRADOR EXEMPLO COMERCIO LTDA</RazaoSocial>
+            <Endereco>
+              <Endereco>RUA DOS COMPRADORES</Endereco>
+              <Numero>255</Numero>
+              <Bairro>CENTRO</Bairro>
+              <CodigoMunicipio>3537107</CodigoMunicipio>
+              <Uf>SP</Uf>
+              <CodigoPais>1058</CodigoPais>
+              <Cep>13920000</Cep>
+            </Endereco>
+          </Tomador>
+          <RegimeEspecialTributacao>6</RegimeEspecialTributacao>
+          <OptanteSimplesNacional>1</OptanteSimplesNacional>
+          <IncentivoFiscal>2</IncentivoFiscal>
+        </InfDeclaracaoPrestacaoServico>
+      </DeclaracaoPrestacaoServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>

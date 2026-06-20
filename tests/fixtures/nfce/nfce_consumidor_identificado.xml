@@ -1,0 +1,145 @@
+<?xml version="1.0"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe35260544332211000199650010000022223344556677" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <cNF>33445566</cNF>
+        <natOp>Venda ao consumidor</natOp>
+        <mod>65</mod>
+        <serie>1</serie>
+        <nNF>2222</nNF>
+        <dhEmi>2026-06-06T12:00:00-03:00</dhEmi>
+        <tpNF>1</tpNF>
+        <idDest>1</idDest>
+        <cMunFG>3550308</cMunFG>
+        <tpImp>4</tpImp>
+        <tpEmis>1</tpEmis>
+        <cDV>7</cDV>
+        <tpAmb>1</tpAmb>
+        <finNFe>1</finNFe>
+        <indFinal>1</indFinal>
+        <indPres>1</indPres>
+        <procEmi>0</procEmi>
+        <verProc>1.0.0</verProc>
+      </ide>
+      <emit>
+        <CNPJ>44332211000199</CNPJ>
+        <xNome>VAREJO EXEMPLO LTDA</xNome>
+        <enderEmit>
+          <xLgr>RUA DO COMERCIO</xLgr>
+          <nro>80</nro>
+          <xBairro>CENTRO</xBairro>
+          <cMun>3550308</cMun>
+          <xMun>SAO PAULO</xMun>
+          <UF>SP</UF>
+          <CEP>01200000</CEP>
+          <cPais>1058</cPais>
+          <xPais>BRASIL</xPais>
+        </enderEmit>
+        <IE>666777888</IE>
+        <CRT>3</CRT>
+      </emit>
+      <dest>
+        <CPF>11122233344</CPF>
+        <xNome>CONSUMIDOR EXEMPLO IDENTIFICADO</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>V002</cProd>
+          <cEAN>SEM GTIN</cEAN>
+          <xProd>PRODUTO DE VAREJO EXEMPLO B</xProd>
+          <NCM>21069090</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>2.0000</qCom>
+          <vUnCom>40.0000000000</vUnCom>
+          <vProd>80.00</vProd>
+          <indTot>1</indTot>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <orig>0</orig>
+              <CST>00</CST>
+              <modBC>3</modBC>
+              <vBC>80.00</vBC>
+              <pICMS>18.0000</pICMS>
+              <vICMS>14.40</vICMS>
+            </ICMS00>
+          </ICMS>
+          <IBSCBS>
+            <CST>000</CST>
+            <cClassTrib>000001</cClassTrib>
+            <gIBSCBS>
+              <vBC>80.00</vBC>
+              <gIBSUF><pIBSUF>0.1000</pIBSUF><vIBSUF>0.08</vIBSUF></gIBSUF>
+              <gIBSMun><pIBSMun>0.0000</pIBSMun><vIBSMun>0.00</vIBSMun></gIBSMun>
+              <vIBS>0.08</vIBS>
+              <gCBS><pCBS>0.9000</pCBS><vCBS>0.72</vCBS></gCBS>
+            </gIBSCBS>
+          </IBSCBS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>80.00</vBC>
+          <vICMS>14.40</vICMS>
+          <vICMSDeson>0.00</vICMSDeson>
+          <vFCP>0.00</vFCP>
+          <vBCST>0.00</vBCST>
+          <vST>0.00</vST>
+          <vFCPST>0.00</vFCPST>
+          <vFCPSTRet>0.00</vFCPSTRet>
+          <vProd>80.00</vProd>
+          <vFrete>0.00</vFrete>
+          <vSeg>0.00</vSeg>
+          <vDesc>0.00</vDesc>
+          <vII>0.00</vII>
+          <vIPI>0.00</vIPI>
+          <vIPIDevol>0.00</vIPIDevol>
+          <vPIS>0.00</vPIS>
+          <vCOFINS>0.00</vCOFINS>
+          <vOutro>0.00</vOutro>
+          <vNF>80.00</vNF>
+        </ICMSTot>
+        <IBSCBSTot>
+          <vBCIBSCBS>80.00</vBCIBSCBS>
+          <gIBS>
+            <gIBSUF><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSUF>0.08</vIBSUF></gIBSUF>
+            <gIBSMun><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSMun>0.00</vIBSMun></gIBSMun>
+            <vIBS>0.08</vIBS>
+            <vCredPres>0.00</vCredPres>
+            <vCredPresCondSus>0.00</vCredPresCondSus>
+          </gIBS>
+          <gCBS>
+            <vDif>0.00</vDif>
+            <vDevTrib>0.00</vDevTrib>
+            <vCBS>0.72</vCBS>
+            <vCredPres>0.00</vCredPres>
+            <vCredPresCondSus>0.00</vCredPresCondSus>
+          </gCBS>
+        </IBSCBSTot>
+        <vNFTot>80.80</vNFTot>
+      </total>
+      <pag>
+        <detPag>
+          <tPag>03</tPag>
+          <vPag>80.80</vPag>
+        </detPag>
+      </pag>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <tpAmb>1</tpAmb>
+      <verAplic>TESTE</verAplic>
+      <chNFe>35260544332211000199650010000022223344556677</chNFe>
+      <dhRecbto>2026-06-06T12:01:00-03:00</dhRecbto>
+      <nProt>135260000000007</nProt>
+      <digVal>GGGGGGGGGGGGGGGGGGGGGGGGGGG=</digVal>
+      <cStat>100</cStat>
+      <xMotivo>Autorizado o uso da NFC-e</xMotivo>
+    </infProt>
+  </protNFe>
+</nfeProc>
